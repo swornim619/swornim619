@@ -26,7 +26,6 @@ Cybersecurity learner with hands-on VAPT experience and a track record of indepe
 - Forgot I even reported that Keycloak bug until I googled my own name and the AI mode told me.
 - I can't remember names, but I can remember the colour of jacket you wore.
 - I love writing shitty poems.
-- I might reply you on insta rather than other platforms (might even idk)
 ---
 
 ### 🔎 Vulnerability Research & Responsible Disclosure
